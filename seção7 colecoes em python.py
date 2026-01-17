@@ -1,0 +1,135 @@
+"""
+Listas
+
+Listas em Python funciona como vetores/matrizes (arrays) em outras linguagens, com a diferença de serem DINÂMICOS e também de podermos colocal QUALQUER tipo de dado.
+
+Linguagem C/Java: arrays.
+    - Possuem tipos e tamanho de dados fixos:
+    Ou seja, nestas lingugagens se você criar um array do tipo int e com tamanho igual a 5, este arraysempre será do tipo inteiro e poderá ter no máximo 5 valores.
+
+Já em python:
+
+    -Dinâmico: Não possuem tamanho fixo: Ou seja, podemos criar a lista e simplismente ir adicionando elementos:
+    -Qualquer tipo de dado: Não possuem tipo de dado fixo: Ou seja, podemos colocar qualquer tipo de dado:
+
+As listas em python são representadas por colcheter : []
+
+#Podems checar se determiado valor está contido na lista
+
+num = 4
+if num in lista1:
+    print(f'contem o numero {num}')
+else:
+    print(f'nao contem o numero {num}')
+
+if 'f' in lista5:
+    print('Contem a letra f')
+else:
+    print('não Contem a letra f')
+
+#Podemos facilmente ordenar uma lista
+
+lista1.sort()
+print(lista1)
+lista5.sort()
+print(lista5)
+
+#Podemos facilmente contar o numero de ocorrencias de um valor em uma lista
+
+print(lista1.count(1))
+print(lista5.count('R'))
+
+#Podemos facilmente adicionar elementos em listas
+#OBS: Para adicionar elementos em listas, utilizamos a função append
+#OBS: Com append, nós só conseguimos adicionar 1 elemento por vez
+
+print(lista1)
+lista1.append(45)
+print(lista1)
+lista1.sort()
+print(lista1)
+lista1.append([100, 101, 102])
+print(lista1)
+lista6 = [1,2,3,4,5]
+lista1.append(lista6)
+print(lista1)
+
+#OBS: extend adiciona o/os elementos na lista como elemento unico e não como uma lista completa como o append
+
+lista1.extend(lista6) 
+print(lista1)
+lista1.extend(lista5) 
+print(lista1)
+
+#Podemos inserir um novo elemento na lista informando a posição do indice
+#OBS: Isso não substitui o valor inicial. O menso será deslocado para a direita da lista, ou seja, se eu adicionar um numero em determinada posição na lista, todos os valores que estão na posição a direita dele, todos serão deslocados pra direita.
+lista1.insert(0, 1010)
+print(lista1)
+
+#Podemos facilmente juntar duas ou mais listas
+
+lista7 = lista1 + lista2 #faz o mesmo que a função extend
+print(lista7)
+
+lista1.extend(lista2)
+print(lista1)
+
+print(lista1)
+print(lista2)
+
+#OBS: Podemos facilmente inverter os elementos da lista basta usar a função .reverse
+
+lista1.reverse()
+lista2.reverse()
+
+print(lista1)
+print(lista2)
+
+#Mesma coisa de usar um slice
+print(lista1[::-1])
+print(lista2[::-1])
+
+
+#Podemos facilmente copiar uma lista usando a função .copy()
+
+lista6 = lista1.copy()
+
+print(lista1)
+print(lista6)
+
+#Podemos facilmente contar a quantidade de elementos existem dentro da lista usando a função len
+cont = len(lista2)
+print(f'exitem {cont} elementos na lista')
+
+#Podemos facilmente eliminar o ultimo elemento da lista usando a função pop
+#O pop não só elimina como me retorna o elemento removido da lista
+#Se não houver elemento no indice informado, teremos um erro, indexerror
+print(lista5)
+removido = lista5.pop()
+print(lista5) 
+
+print('o elemento removido é',removido)
+
+#tambem podemos remover um elemento de uma determinada posição da lista, tambem usando pop
+
+vizu = lista5.pop(0)
+
+print('A lista é ->',lista5)
+print('O elemento removido é -> ',vizu)
+
+"""
+
+type([])
+
+lista1 = [1, 99, 4, 27, 15, 22, 3, 1, 44, 42, 27]
+lista2 = ['R', 'a', 'f', 'a', 'e', 'l', ' ', 'R', 'o', 'm', 'a', 'o']
+lista3 =  []
+lista4 = list(range(11))
+lista5 = list('Rafael Romao')
+
+#Podemos facilmente remover todos os elementos das lista usando a função clear
+
+print(lista5)
+
+lista5.clear()
+print('Lista limpa ->',lista5)
