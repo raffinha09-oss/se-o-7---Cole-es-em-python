@@ -199,15 +199,117 @@ while produto != 'sair':
 for produto in carrinho:
     print(produto)
 
+
     
+#Utilizando variáveis em listas
+
+numeros = [1, 2, 3, 4, 5]
+print(numeros)
+
+num1 = 1
+num2 = 2
+num3 = 3
+num4 = 4
+num5 = 5
+
+numeros = [num1, num2, num3, num4, num5]
+print(numeros)
+
+#Fazemos acesso aos elementos de forma indexada
+#           0         1        2        3
+cores = ['Verde', 'Amarelo', 'azul', 'branco']
+
+print(cores[0])
+print(cores[1])
+print(cores[2])
+print(cores[3])
+
+
+#Fazendo acesso aos elementos de forma indexada inversa
+#Para entender melhor o indice negativo, pense na lista como um angulo de 360 graus, onde a um sinal positivo e um negativo de cada lado do circulo.
+
+#          -4        -3       -2       -1
+cores = ['Verde', 'Amarelo', 'azul', 'branco']
+print(cores[-1])
+print(cores[-2])
+print(cores[-3])
+print(cores[-4])
+
+
+for cor in cores:
+    print(cor)
+
+indice = 0
+
+while indice < len(cores):
+    print(cores[indice])
+    indice = indice + 1
+
+#           0         1        2        3
+cores = ['Verde', 'Amarelo', 'azul', 'branco']
+
+# Gerar inidice em um for
+
+for indice, cor in enumerate(cores):
+    print(indice,cor)
+
+#Listas aceitam valores repetidos
+
+lista = []
+lista.append(42)
+lista.append(19)
+lista.append(42)
+print(lista)
+
+
 """
 
-type([])
 
 lista1 = [1, 99, 4, 27, 15, 22, 3, 1, 44, 42, 27]
 lista2 = ['R', 'a', 'f', 'a', 'e', 'l', ' ', 'R', 'o', 'm', 'a', 'o']
 lista3 =  []
 lista4 = list(range(11))
 lista5 = list('Rafael Romao')
+
+# Vamos conhecer outros métodos não tão importantes mas tambem úteis
+
+#EX 1:
+#Encontrar o indice de um elemento na lista
+
+numeros = [5, 5, 6, 7, 8, 5, 8, 9, 10]
+produtos = ['ps2', 'ps3', 'ps4']
+
+#Em qual indice da lista está o valor 6?
+print(numeros.index(6))
+
+#Em qual indice da lista está o valor 9?
+
+print(numeros.index(9))
+
+#OBS: Caso tenha o mesmo valor em mais de uma posição na lista, o index retorna o que está primeiro da direta pra esquerda
+print(numeros.index(8))
+print(numeros.index(8))
+
+# OBS: caso não tenha esse elemento na lista, será apresentado um erro
+#print(numeros.index(15)) -> ERRO
+
+#Podemos fazer busca dentro de um range, ou seja, qual indice começar a buscar
+print(numeros.index(5, 1)) #Buscando a partir do indice 1
+print(numeros.index(5, 2)) #Buscando a partir do indice 2
+#OBS: Caso não tenha este elemento na lista, será apresentado ERRO
+#Podemos fazer busca dentro de um range, inicio/fim
+
+print(numeros.index(8, 6, 8)) #Buscar o valor 8 entre os indices 6 e 8 da minha lista
+
+
+
+
+
+
+
+
+
+
+
 
 
