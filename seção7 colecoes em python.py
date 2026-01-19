@@ -117,6 +117,89 @@ vizu = lista5.pop(0)
 print('A lista é ->',lista5)
 print('O elemento removido é -> ',vizu)
 
+
+#Podemos facilmente remover todos os elementos das lista usando a função clear
+
+print(lista5)
+
+lista5.clear()
+print('Lista limpa ->',lista5)
+
+#Podemos facilmente fazer uma multiplicação de uma lista usando o *
+
+nova = [1,2,3]
+print(nova)
+nova = nova * 3
+print(nova)
+
+#Podemos facilmente converter uma string para uma lista usando o .split
+#OBS: Por padrão o split separa os elementos da lista pelo espaço entre eles
+
+#Ex 1:
+nome = 'Rafael Romao da Silva'
+print(nome)
+nome = nome.split()
+print(nome)
+
+#Ex 2:
+
+nome = 'Rafael, Romao, da, Silva'
+print(nome)
+nome = nome.split()
+print(nome)
+nome = 'Rafael, Romao, da, Silva'
+nome = nome.split(',') # -> Podemos falar para o programa tb, que o separador da minha lista não é mais o espaço e sim a ( , ).
+print(nome)
+
+#Convertendo uma lista em string
+
+lista6 = ['rafael', 'romao', 'da', 'silva']
+print(lista6)
+
+nome = ' '.join(lista6) #Com o join eu quero dizer que, nessa lista, pega cada elemento e atribui espaço entre eles e monta uma string pra mim.
+print(nome)
+nome = '-'.join(lista6) #Pega essa lista pra mim e separa ela pelo elemento que está entre aspas simples .join(lista6)
+print(nome)
+
+#Em resumo, em lista podemos colocar todo tipo de dado e manipular da forma que a gente quiser, inclusive podemos misturar tipos de dados em uma mesma lista.
+
+lista = [1, 1.2, True, 'Rafa', 'r', [1,2,3], 12345678910]
+print(lista)
+
+#Iterando sobre listas usando for.
+
+#Exemplo 1:
+soma = 0
+lista = lista1.sort()
+for elemento in lista1:
+    print(elemento)
+    soma = soma + elemento
+print(soma)
+
+#Exemplo 2:
+soma =''
+for elemento in lista2:
+    print(elemento)
+    soma = soma + elemento
+print(soma)
+
+#Iterando sobre lista usando o while:
+
+#Exemplo 1, vamos fazer uma lista de comparas e ir adicionando o produto no carrinho:
+
+carrinho = []
+produto = ''
+
+while produto != 'sair':
+    print("Adicione um produto na lista ou digite 'sair', para sair")
+    produto = input()
+    if produto != 'sair':
+        carrinho.append(produto)
+        
+for produto in carrinho:
+    print(produto)
+
+    
 """
 
 type([])
@@ -127,9 +210,4 @@ lista3 =  []
 lista4 = list(range(11))
 lista5 = list('Rafael Romao')
 
-#Podemos facilmente remover todos os elementos das lista usando a função clear
 
-print(lista5)
-
-lista5.clear()
-print('Lista limpa ->',lista5)
