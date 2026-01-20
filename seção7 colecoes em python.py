@@ -1,11 +1,13 @@
 """
 Listas
 
-Listas em Python funciona como vetores/matrizes (arrays) em outras linguagens, com a diferença de serem DINÂMICOS e também de podermos colocal QUALQUER tipo de dado.
+Listas em Python funciona como vetores/matrizes (arrays) em outras linguagens, com a diferença de serem DINÂMICOS 
+e também de podermos colocal QUALQUER tipo de dado.
 
 Linguagem C/Java: arrays.
     - Possuem tipos e tamanho de dados fixos:
-    Ou seja, nestas lingugagens se você criar um array do tipo int e com tamanho igual a 5, este arraysempre será do tipo inteiro e poderá ter no máximo 5 valores.
+    Ou seja, nestas lingugagens se você criar um array do tipo int e com tamanho igual a 5, este
+    arraysempre será do tipo inteiro e poderá ter no máximo 5 valores.
 
 Já em python:
 
@@ -62,7 +64,9 @@ lista1.extend(lista5)
 print(lista1)
 
 #Podemos inserir um novo elemento na lista informando a posição do indice
-#OBS: Isso não substitui o valor inicial. O menso será deslocado para a direita da lista, ou seja, se eu adicionar um numero em determinada posição na lista, todos os valores que estão na posição a direita dele, todos serão deslocados pra direita.
+#OBS: Isso não substitui o valor inicial. O menso será deslocado para a direita da lista, ou seja, 
+#se eu adicionar um numero em determinada posição na lista, todos os valores que estão na posição a 
+#direita dele, todos serão deslocados pra direita.
 lista1.insert(0, 1010)
 print(lista1)
 
@@ -148,7 +152,8 @@ print(nome)
 nome = nome.split()
 print(nome)
 nome = 'Rafael, Romao, da, Silva'
-nome = nome.split(',') # -> Podemos falar para o programa tb, que o separador da minha lista não é mais o espaço e sim a ( , ).
+nome = nome.split(',') # -> Podemos falar para o programa tb, que o separador da minha lista não é 
+mais o espaço e sim a ( , ).
 print(nome)
 
 #Convertendo uma lista em string
@@ -156,12 +161,14 @@ print(nome)
 lista6 = ['rafael', 'romao', 'da', 'silva']
 print(lista6)
 
-nome = ' '.join(lista6) #Com o join eu quero dizer que, nessa lista, pega cada elemento e atribui espaço entre eles e monta uma string pra mim.
+nome = ' '.join(lista6) #Com o join eu quero dizer que, nessa lista, pega cada elemento e atribui 
+espaço entre eles e monta uma string pra mim.
 print(nome)
 nome = '-'.join(lista6) #Pega essa lista pra mim e separa ela pelo elemento que está entre aspas simples .join(lista6)
 print(nome)
 
-#Em resumo, em lista podemos colocar todo tipo de dado e manipular da forma que a gente quiser, inclusive podemos misturar tipos de dados em uma mesma lista.
+#Em resumo, em lista podemos colocar todo tipo de dado e manipular da forma que a gente quiser, 
+#inclusive podemos misturar tipos de dados em uma mesma lista.
 
 lista = [1, 1.2, True, 'Rafa', 'r', [1,2,3], 12345678910]
 print(lista)
@@ -226,7 +233,8 @@ print(cores[3])
 
 
 #Fazendo acesso aos elementos de forma indexada inversa
-#Para entender melhor o indice negativo, pense na lista como um angulo de 360 graus, onde a um sinal positivo e um negativo de cada lado do circulo.
+#Para entender melhor o indice negativo, pense na lista como um angulo de 360 graus,
+#onde a um sinal positivo e um negativo de cada lado do circulo.
 
 #          -4        -3       -2       -1
 cores = ['Verde', 'Amarelo', 'azul', 'branco']
@@ -261,16 +269,6 @@ lista.append(19)
 lista.append(42)
 print(lista)
 
-
-"""
-
-
-lista1 = [1, 99, 4, 27, 15, 22, 3, 1, 44, 42, 27]
-lista2 = ['R', 'a', 'f', 'a', 'e', 'l', ' ', 'R', 'o', 'm', 'a', 'o']
-lista3 =  []
-lista4 = list(range(11))
-lista5 = list('Rafael Romao')
-
 # Vamos conhecer outros métodos não tão importantes mas tambem úteis
 
 #EX 1:
@@ -286,7 +284,7 @@ print(numeros.index(6))
 
 print(numeros.index(9))
 
-#OBS: Caso tenha o mesmo valor em mais de uma posição na lista, o index retorna o que está primeiro da direta pra esquerda
+#OBS: Caso tenha o mesmo valor em mais de uma posição na lista, o index retorna o que está primeiro da direta pra esquerda.
 print(numeros.index(8))
 print(numeros.index(8))
 
@@ -299,17 +297,120 @@ print(numeros.index(5, 2)) #Buscando a partir do indice 2
 #OBS: Caso não tenha este elemento na lista, será apresentado ERRO
 #Podemos fazer busca dentro de um range, inicio/fim
 
-print(numeros.index(8, 6, 8)) #Buscar o valor 8 entre os indices 6 e 8 da minha lista
+print(numeros.index(8, 3, 5)) #Buscar o valor 8 entre os indices 6 e 8 da minha lista
 
 
+# Revisão de slicing
+
+# range(inicio:fim:passo)
+# Lista[inicio:fim:passo]
+
+#Trabalhando com slice de lista com o parâmetro 'inicio'
+
+lista = [1, 2, 3, 4]
+
+print(lista[1:]) #Iniciando no indice com 1 e pegando todos os restantes 
+#OBS: LEMBRANDO QUE TAMBEM PODEMOS PEGAR OS NUMEROS NEGATIVOS, LEMBRAR DO CIRCULO 360
+print(lista[::]) # : : -> DOIS PONTOS SIGNIFICA QUE VOÇE QUER PEGAR TODOS OS INDICES DA LISTA
+
+lista = [1, 2, 3, 4]
+
+# Trabalhando com slice de lista com o parâmetro 'fim'
+
+print(lista[:2]) # Começa em 0, pega até o indice 2 Menos (-1), que no caso gera o resultado da lista [1, 2]
+
+print(lista[:4]) # Começa em 0, pega até o indice 4 - 1
 
 
+#Trabalhando com slice de lista com o parâmetro 'passo'
+
+print(lista[::2]) #Começa em 0, vai até o final, de 2 em 2
+#lista[1::2] comça em 1 neste caso
+
+#OBS: TAMBEM PODEMOS USAR COM NUMEROS NEGATIVOS
+
+print(lista[1::-1]) #Começa da posição 1 e vem da direita pra esquerda regredindo
 
 
+# Invertendo valores em uma lista
+
+nomes = ['Geek', 'University']
+
+nomes[0], nomes[1] = nomes[1], nomes[0]
+print(nomes)
+
+nomes = ['Geek', 'University']
+
+nomes.reverse()
+print(nomes)
+
+# Soma, Valor_Máximo, Valor_Mínimo, Tamanho
+# * Se os valores forem todos inteiros ou reais. Menos o len, o len é para qualquer tipo de dado não só para int e float
+
+lista = [1, 2, 3, 4, 5, 6]
+
+print(sum(lista)) # soma
+print(max(lista)) # máximo valor
+print(min(lista)) # mínimo valor
+print(len(lista)) # tamanho da lista
 
 
+# Transformar uma lista em tupla
+
+lista = [1, 2, 3, 4, 5, 6]
+print(lista)
+print(type(lista))
+
+tupla = tuple(lista)
+print(tupla)
+print(type(tupla))
+
+# Desempacotamento de lista
+
+lista = [1, 2, 3]
+
+num1, num2, num3 = lista
+
+print(num1)
+print(num2)
+print(num3)
+
+#OBS: Se tivermos um número diferente de elementos na lista ou variáveis para receber os dados, teremos ValueError
+
+# Copiando uma lista para outra (Shallow Copy e Deep Copy)
+
+# Forma 1 - Deep Copy
+
+lista = [1, 2, 3]
+print(lista)
+
+nova = lista.copy()
+
+print(nova)
+
+nova.append(4)
+
+print(lista)
+print(nova)
+
+#Veja que ao ultilizamos lista.copy(), copiamos os dados da lista para uma outra lista, mas elas ficaram totalmente 
+#independentes, ou seja, modificando uma lista não altera a outra, isso em python se chaam de , Deep Copy(Cópia Profunda)
 
 
+"""
 
 
+# Forma 2 - Shallow Copy
 
+lista = [1, 2, 3]
+print(lista)
+
+nova = lista
+print(nova)
+
+nova.append(4)
+print(lista)
+print(nova)
+
+#Veja que utilizamos a cópia via atribuição e copiamos os dados da lista para nova lista, mas após realizar
+#modificação em uma das listas, essa modoficação se refletiu em ambas as listas, isso em python é chamado de Shalow Copy
